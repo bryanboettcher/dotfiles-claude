@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(git clone:*)",
+      "Bash(mkdir:*)",
+      "Bash(for repo in UniTask ZLinq MagicOnion MemoryPack R3 ZString)",
+      "Bash(do echo \"=== $repo ===\")",
+      "Bash(git -C ~/src/repos/Cysharp/$repo log -1 --oneline)",
+      "Bash(done)",
+      "Bash(for repo in ConsoleAppFramework ZLogger MessagePipe Ulid ObservableCollections Utf8StringInterpolation YetAnotherHttpHandler)",
+      "Bash(if [ -d ~/src/repos/Cysharp/$repo/.git ])",
+      "Bash(then echo \"SUCCESS: Cloned\")",
+      "Bash(git -C ~/src/repos/Cysharp/$repo log --oneline -1)",
+      "Bash(else echo \"ERROR: Not found or not a git repo\")",
+      "Bash(fi)",
+      "Bash(python3 -m venv:*)",
+      "Bash(venv/bin/pip install:*)",
+      "Bash(venv/bin/python:*)",
+      "Bash(tree:*)",
+      "Bash(xargs basename:*)",
+      "Bash(while read file)",
+      "Bash(do sed -i \"s|/home/insta/.claude/agents/|./|g\" $file)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

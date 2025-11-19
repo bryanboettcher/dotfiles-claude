@@ -1,0 +1,13 @@
+# Sensitive credentials
+.credentials.json
+
+# State and cache files
+history.jsonl
+debug/
+projects/
+file-history/
+todos/
+session-env/
+shell-snapshots/
+statsig/
+plans/
